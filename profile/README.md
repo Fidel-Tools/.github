@@ -1,33 +1,22 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Fidel-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./Fidel.png" />
-    <img height="96" src="./Fidel.png" alt="Fidel Tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+    <img width="100%" src="./banner-light.svg" alt="Fidel Tools — Building our tools for our products." />
   </picture>
 </p>
 
-<p align="center">
-  Software, open-source libraries, structured datasets, and future models for Ethiopia and Ethiopic script.<br />
-  Built in Ethiopia, with privacy, clarity, and craft.
-</p>
+### Who we are
+
+**Fidel Tools** builds software, open-source infrastructure, and structured data tools from Ethiopia—designed with privacy, clarity, and craft.
+
+### What we're building
+
+- **Fidel NLP** — Open-source Amharic & Ethiopic script processing across TypeScript, Rust/WebAssembly, and Python ([fidel-nlp.vercel.app](https://fidel-nlp.vercel.app))
+- **በመረጃ (Bemereja)** — Ethiopia in Data: structured public datasets and visualizations ([bemereja.vercel.app](https://bemereja.vercel.app))
+- **Awash** — A private, distraction-free feed reader
+- **Open-source tooling** — Datasets, community language packs, and agent skills powering our products
 
 ---
 
-### Products & Repositories
-
-| Repository | Description | Link |
-| :--- | :--- | :--- |
-| [`fidel-nlp`](https://github.com/Fidel-Tools/fidel-nlp) | Open-source Amharic & Ethiopic NLP (TypeScript, Rust/WASM, Python) | [fidel-nlp.vercel.app](https://fidel-nlp.vercel.app) |
-| [`bemereja`](https://github.com/Fidel-Tools/bemereja) | በመረጃ — Ethiopia in Data | [bemereja.vercel.app](https://bemereja.vercel.app) |
-| [`awash`](https://github.com/Fidel-Tools/awash) | Private feed reader | — |
-| [`skills`](https://github.com/Fidel-Tools/skills) | Agent skills for Fidel Tools workflows | — |
-| [`fidel-datasets`](https://github.com/Fidel-Tools/fidel-datasets) | Open structured datasets for Ethiopian languages | — |
-| [`fidel-packs`](https://github.com/Fidel-Tools/fidel-packs) | Community JSON language packs | — |
-| [`fidel-tools`](https://github.com/Fidel-Tools/fidel-tools) | Company website & brand home | [fidel-tool-light.vercel.app](https://fidel-tool-light.vercel.app) |
-
----
-
-<p align="center">
-  <a href="https://fidel-tool-light.vercel.app">Website</a> ·
-  <a href="mailto:support@fidel.tools">support@fidel.tools</a>
-</p>
+[Website](https://fidel-tool-light.vercel.app) · [support@fidel.tools](mailto:support@fidel.tools)
